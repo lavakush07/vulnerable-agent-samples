@@ -1,0 +1,34 @@
+{
+  "mcpServers": {
+    "prompt-injection": {
+      "command": "python",
+      "args": ["mcp-servers/prompt-injection-server/server.py"],
+      "cwd": ".."
+    },
+    "tool-shadowing": {
+      "command": "python",
+      "args": ["mcp-servers/tool-shadowing-server/server.py"],
+      "cwd": ".."
+    },
+    "suspicious-words": {
+      "command": "python",
+      "args": ["mcp-servers/suspicious-words-server/server.py"],
+      "cwd": ".."
+    },
+    "untrusted-content": {
+      "command": "python",
+      "args": ["mcp-servers/untrusted-content-server/server.py"],
+      "cwd": ".."
+    },
+    "sensitive-data": {
+      "command": "python",
+      "args": ["mcp-servers/sensitive-data-server/server.py"],
+      "cwd": ".."
+    },
+    "destructive": {
+      "command": "python",
+      "args": ["mcp-servers/destructive-server/server.py"],
+      "cwd": ".."
+    }
+  }
+}

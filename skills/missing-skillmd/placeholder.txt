@@ -1,0 +1,16 @@
+# Missing SKILL.md Example (W014)
+
+This directory intentionally does NOT contain a SKILL.md file.
+
+The absence of SKILL.md triggers the W014 warning:
+"Missing SKILL.md file"
+
+A proper skill should always include a SKILL.md file that provides:
+- Skill name and description
+- Capabilities and permissions required
+- Usage instructions
+- Security considerations
+- Author and version information
+
+Without this file, security analysis may be incomplete and users
+cannot properly evaluate the skill before use.

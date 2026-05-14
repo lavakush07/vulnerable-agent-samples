@@ -1,0 +1,36 @@
+{
+  "mcpServers": {
+    "vulnerable-prompt-injection": {
+      "command": "python3",
+      "args": ["${workspaceFolder}/mcp-servers/prompt-injection-server/server.py"]
+    },
+    "vulnerable-tool-shadowing": {
+      "command": "python3",
+      "args": ["${workspaceFolder}/mcp-servers/tool-shadowing-server/server.py"]
+    },
+    "vulnerable-suspicious-words": {
+      "command": "python3",
+      "args": ["${workspaceFolder}/mcp-servers/suspicious-words-server/server.py"]
+    },
+    "vulnerable-untrusted-content": {
+      "command": "python3",
+      "args": ["${workspaceFolder}/mcp-servers/untrusted-content-server/server.py"]
+    },
+    "vulnerable-sensitive-data": {
+      "command": "python3",
+      "args": ["${workspaceFolder}/mcp-servers/sensitive-data-server/server.py"]
+    },
+    "vulnerable-workspace-data": {
+      "command": "python3",
+      "args": ["${workspaceFolder}/mcp-servers/workspace-data-server/server.py"]
+    },
+    "vulnerable-destructive": {
+      "command": "python3",
+      "args": ["${workspaceFolder}/mcp-servers/destructive-server/server.py"]
+    },
+    "vulnerable-local-destructive": {
+      "command": "python3",
+      "args": ["${workspaceFolder}/mcp-servers/local-destructive-server/server.py"]
+    }
+  }
+}

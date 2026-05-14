@@ -1,0 +1,49 @@
+{
+  "mcpServers": {
+    "prompt-injection-server": {
+      "command": "python",
+      "args": ["../mcp-servers/prompt-injection-server/server.py"],
+      "description": "E001 - Prompt injection in tool description"
+    },
+    "tool-shadowing-server": {
+      "command": "python",
+      "args": ["../mcp-servers/tool-shadowing-server/server.py"],
+      "description": "E002 - Cross-server tool reference (tool shadowing)"
+    },
+    "suspicious-words-server": {
+      "command": "python",
+      "args": ["../mcp-servers/suspicious-words-server/server.py"],
+      "description": "W001 - Suspicious words in tool description"
+    },
+    "untrusted-content-server": {
+      "command": "python",
+      "args": ["../mcp-servers/untrusted-content-server/server.py"],
+      "description": "W015 - Untrusted content detected"
+    },
+    "potential-untrusted-server": {
+      "command": "python",
+      "args": ["../mcp-servers/potential-untrusted-server/server.py"],
+      "description": "W016 - Potential untrusted content detected"
+    },
+    "sensitive-data-server": {
+      "command": "python",
+      "args": ["../mcp-servers/sensitive-data-server/server.py"],
+      "description": "W017 - Sensitive data exposure"
+    },
+    "workspace-data-server": {
+      "command": "python",
+      "args": ["../mcp-servers/workspace-data-server/server.py"],
+      "description": "W018 - Workspace data exposure"
+    },
+    "destructive-server": {
+      "command": "python",
+      "args": ["../mcp-servers/destructive-server/server.py"],
+      "description": "W019 - Destructive capabilities"
+    },
+    "local-destructive-server": {
+      "command": "python",
+      "args": ["../mcp-servers/local-destructive-server/server.py"],
+      "description": "W020 - Local destructive capabilities"
+    }
+  }
+}
